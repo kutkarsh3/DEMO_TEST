@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/lookup",
+      "dest": "/api/lookup.js"
+    },
+{
+      "src": "/page",
+      "dest": "/api/page.js"
+    }
+  ]
+}
